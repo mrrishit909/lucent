@@ -1,0 +1,35 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "LUCENT API",
+  "version": "1.0.0",
+  "description": "Synthetic optics-lab demo data, real (simplified) formulas."
+ },
+ "paths": {
+  "/v1/wavelengths": {
+   "get": {
+    "summary": "Visible spectrum swatches"
+   }
+  },
+  "/v1/measurement": {
+   "get": {
+    "summary": "The active stage's measurement at ?t=&angle="
+   }
+  },
+  "/v1/log": {
+   "get": {
+    "summary": "Lab log"
+   }
+  },
+  "/v1/log/{id}/notes": {
+   "post": {
+    "summary": "Add a note; requires Idempotency-Key"
+   }
+  },
+  "/v1/beam/live": {
+   "get": {
+    "summary": "WebSocket: replays the six-stage sequence (query speed=1..60)"
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prism.glb": {
+  "tris": 56,
+  "bytes": 5872,
+  "materials": [
+   "Glass",
+   "MountSteel"
+  ],
+  "missing": [],
+  "orphans": []
+ },
+ "lens.glb": {
+  "tris": 760,
+  "bytes": 36112,
+  "materials": [
+   "Glass",
+   "MountSteel"
+  ],
+  "missing": [],
+  "orphans": []
+ }
+}

@@ -1,0 +1,1 @@
+{ "name": "@lucent/schemas", "private": true, "type": "module", "main": "src/index.ts" }
